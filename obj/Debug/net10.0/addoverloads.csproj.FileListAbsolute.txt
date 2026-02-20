@@ -1,0 +1,14 @@
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.AssemblyInfoInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.AssemblyInfo.cs
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.csproj.CoreCompileInputs.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\bin\Debug\net10.0\addoverloads.exe
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\bin\Debug\net10.0\addoverloads.deps.json
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\bin\Debug\net10.0\addoverloads.runtimeconfig.json
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\bin\Debug\net10.0\addoverloads.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\bin\Debug\net10.0\addoverloads.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\refint\addoverloads.dll
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.pdb
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\addoverloads.genruntimeconfig.cache
+C:\Users\chand\OneDrive\Desktop\DotNet\addoverloads\obj\Debug\net10.0\ref\addoverloads.dll
